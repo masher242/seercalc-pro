@@ -30,7 +30,7 @@ export default function BlogArticleBrands() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Best AC Brands 2026: Reliability Rankings & Expert Reviews",
-            "dateModified": "2026-01-04",
+            "dateModified": "2026-12-23",
             "author": AUTHOR_REF,
             "publisher": PUBLISHER_REF,
             "description": "Trane, Carrier, Lennox, or Goodman? Compare 15+ air conditioner brands by reliability, SEER2 efficiency, warranty, price, and customer satisfaction. Updated for 2026."
@@ -116,7 +116,7 @@ export default function BlogArticleBrands() {
             <p className="text-xl text-gray-600 leading-relaxed">
               Trane, Carrier, Lennox, or Goodman? Compare 15+ air conditioner brands by reliability, SEER2 efficiency, warranty, price, and customer satisfaction. Updated for 2026 with real pricing data.
             </p>
-            <ArticleByline />
+            <ArticleByline updated="2026-12-23" />
           </header>
 
           {/* Quick Answer — AI/GEO optimized */}
@@ -136,6 +136,20 @@ export default function BlogArticleBrands() {
               </p>
               <p className="mb-0">
                 This guide cuts through the noise. We evaluated 15+ central AC brands using real 2025–2026 pricing data, manufacturer specifications, warranty documents, Consumer Reports reliability trends, and professional HVAC contractor tier lists to help you make a confident choice.
+              </p>
+            </section>
+
+            {/* Owner-supplied experience (Dec 23, 2026); see claude/owner-anecdotes.md. Don't add details he hasn't given. */}
+            <section id="our-stores" className="mb-12 bg-slate-50 border-l-4 border-[#17204d] p-6 rounded-r-lg">
+              <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4">From Our Own Stores: Goodman and Carrier</h2>
+              <p className="mb-4">
+                I run retail stores in the Caribbean, where the AC works all year. Over time we've had four or five <strong>Goodman</strong> units, and I've found them a fairly good balance between cost and reliability. We've also used <strong>Carrier</strong>, and those have been very reliable.
+              </p>
+              <p className="mb-4">
+                We ended up with more Goodman than Carrier mainly because that's what our suppliers mostly used. That's worth knowing before you shop: the brands your local suppliers carry may narrow your choice before any ranking does. Ask which brands they stock and service before you settle on one.
+              </p>
+              <p className="mb-0 text-sm text-gray-600">
+                This is one owner's experience with a handful of units, not a reliability study. The rankings below draw on the wider sources listed in section 1. More detail: <Link to="/brands/goodman" className="text-blue-600 hover:underline">Goodman review</Link> and <Link to="/brands/carrier" className="text-blue-600 hover:underline">Carrier review</Link>.
               </p>
             </section>
 
