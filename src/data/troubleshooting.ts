@@ -523,7 +523,12 @@ export const SYMPTOMS: Symptom[] = [
   {
     slug: 'ac-smells',
     published: '2026-10-17',
-    updated: '2026-10-17',
+    updated: '2026-12-23',
+    // EPA on UV lamps: https://www.epa.gov/mold/does-ultraviolet-uv-radiation-uv-lamps-kill-mold
+    fromExperience: [
+      'In our stores we\'ve installed UV lights by the air handling units in the past, to help kill mold and keep it from continually building up. We noticed an improvement: the area around the coil and the intakes stayed cleaner.',
+      'I\'d still treat a UV light as an extra, not the fix. Results vary, and the EPA says the typical units used in homes have limited effectiveness against mold and bacteria. Change the filter, clear the drain and clean the coil first.',
+    ],
     name: 'AC smells bad',
     title: 'AC Smells Bad? Musty, Burning and Other Odors Explained',
     h1: 'Bad Smell From Your AC? What Musty, Burning and Other Odors Mean',
@@ -655,8 +660,11 @@ export const SYMPTOMS: Symptom[] = [
   {
     slug: 'ac-running-constantly',
     published: '2026-10-17',
-    updated: '2026-10-26',
-    fromExperience: 'We\'ve lost efficiency in our stores to damaged duct insulation in the ceiling, including tears made by other workmen doing unrelated jobs up there. A thermal camera that plugs into a phone makes it easy to find: damaged or missing insulation shows up clearly against the sections that are still covered. After anyone has worked in your ceiling or attic, it\'s worth a look.',
+    updated: '2026-12-23',
+    fromExperience: [
+      'Check the filters on every part of the system, not only the easy one to reach, and especially at the air intakes. When those clog, the unit has to work harder than it should.',
+      'We\'ve lost efficiency in our stores to damaged duct insulation in the ceiling, including tears made by other workmen doing unrelated jobs up there. A thermal camera that plugs into a phone makes it easy to find: damaged or missing insulation shows up clearly against the sections that are still covered. After anyone has worked in your ceiling or attic, it\'s worth a look.',
+    ],
     name: 'AC running nonstop',
     title: "AC Running Constantly? When It's Normal and When It's Not",
     h1: "AC Running Nonstop? When It's Normal and How to Find the Problem",
