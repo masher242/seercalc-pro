@@ -1289,7 +1289,7 @@ export default function BlogArticleBrands() {
             </div>
 
             <div className="mt-8 text-sm text-gray-500">
-              <p>Last updated: January 4, 2026</p>
+              <p>Last updated: December 23, 2026</p>
             </div>
           </div>
         </article>
