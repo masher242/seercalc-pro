@@ -2161,14 +2161,14 @@ const countries$3 = [
     name: "United Kingdom",
     slug: "united-kingdom",
     currency: "GBP",
-    rate: 0.2632,
+    rate: 0.3269,
     rateNote: "Ofgem price cap unit rate (Direct Debit, GB average, no VAT)",
-    asOf: "October 1 to December 31, 2026",
-    standingChargePerDay: 0.5483,
+    asOf: "January 1 to March 31, 2027",
+    standingChargePerDay: 0.5477,
     typicalKwh: 2500,
     typicalKwhSource: "Ofgem typical domestic consumption value (medium, electricity), from July 1, 2026",
-    source: "Ofgem energy price cap, electricity unit rate, Direct Debit, GB average, October 1 to December 31, 2026",
-    sourceUrl: "https://ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+    source: "Ofgem energy price cap, electricity unit rate, Direct Debit, GB average, January 1 to March 31, 2027 (announced November 25, 2026)",
+    sourceUrl: "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027",
     cities: [
       {
         name: "London",
@@ -2190,7 +2190,7 @@ const countries$3 = [
     refCity: "London",
     article: "the",
     tariff: [
-      "Under the price cap you also pay a daily standing charge of 54.83p, but that's fixed: running the AC only adds the unit rate. The price cap changes every three months, and fixed-price deals can be cheaper or dearer. The government has removed VAT from electricity bills from October 1, 2026 to March 31, 2027, and the cap figures already reflect that.",
+      "Under the price cap you also pay a daily standing charge of 54.77p, but that's fixed: running the AC only adds the unit rate. The price cap changes every three months, and fixed-price deals can be cheaper or dearer. The government has removed VAT from electricity bills from October 1, 2026 until at least March 31, 2027, and the cap figures already reflect that.",
       "Few UK homes have air conditioning, so the realistic choice in a heatwave is usually a portable unit or a single wall-mounted split. Time-of-use tariffs with cheap overnight rates don't help much, because cooling is needed in the afternoon and evening."
     ]
   },
